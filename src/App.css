@@ -1,0 +1,43 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+}
+.container{
+    display: grid;
+    background-color: #a39f9fda;
+    grid-template-columns: repeat(auto-fit, minmax(180px,2fr) );
+}
+.card{
+    border-radius: 13px;
+    background-color: rgb(241, 235, 235);
+    color: #111;
+    margin: 13px;
+    display: flex;
+    flex-direction: column;
+    font-weight: bolder;
+}
+.btnBox{
+    display: flex;
+    justify-content: space-between;
+}
+.btn{
+    font-size: 16px;
+    margin: 7px;
+    padding: 5px;
+    background-color: rgb(39, 175, 39);
+    color: #111;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    margin: 5px 13px;
+}
+.btn:active{
+    background-color: green;
+}
+.btn:disabled{
+    background-color: gray;
+    cursor: not-allowed;
+    color: #666;
+}
